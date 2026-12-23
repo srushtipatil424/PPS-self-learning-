@@ -10,7 +10,7 @@ Branch / Department: CSE(AIML)
 
 Academic Year: 2026-2027
 
-GitHub:
+GitHub:https://github.com/srushtipatil424/PPS-self-learning-/tree/main
 
 📂 Repository Structure
 assignment1_a.c - Syntax error fix
