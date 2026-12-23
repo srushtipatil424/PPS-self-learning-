@@ -1,2 +1,24 @@
-# PPS-self-learning-
-PPS - self- learning assignment 
+Welcome to my repository for the Programming Through Problem Solving (PPS) coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
+
+🎓 Student Details Student Name: Srushti Patil
+
+Roll Number / PRN: 99
+
+Course Name: Programming Through Problem Solving (PPS)
+
+Branch / Department: CSE(AIML)
+
+Academic Year: 2026-2027
+
+GitHub:
+
+📂 Repository Structure
+assignment1_a.c - Syntax error fix
+assignment1_b.c - Logical error fix
+assignment1_c.c - Infinite loop fix
+assignment2.c - Basic File I/O
+assignment3.c - Multiple Student Records
+assignment5.c - AI-commented version
+▶️ How to Run
+gcc assignment2.c -o assignment2
+./assignment2
